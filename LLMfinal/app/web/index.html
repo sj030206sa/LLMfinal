@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>짐픽(JimPick) · 당신의 여행에 필요한 것만.</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="top-inner">
+  <button class="brand" data-tab="home" aria-label="짐픽(JimPick) 홈">
+    <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#165C60"/><path d="M8.5 14a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V14Z M14 12V9a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3 M13 16v6m8-6v6" stroke="#fff" stroke-width="1.65" stroke-linecap="round"/></svg>
+    <span>짐픽(JimPick)<small>당신의 여행에 필요한 것만.</small></span>
+  </button>
+  <nav aria-label="주요 화면">
+    <button data-tab="home">홈</button>
+    <button data-tab="plan" title="여행 계획 입력">AI 맞춤 추천</button>
+    <button data-tab="list">나의 체크리스트</button>
+    <button data-tab="scan">AI 누락 검사</button>
+    <button data-tab="turn">자연어 일정 변경</button>
+    <button data-tab="tech">기술·성능</button>
+  </nav>
+  <span class="local"><i aria-hidden="true"></i> 이 PC에 저장</span>
+</div></header>
+<main id="main" tabindex="-1"><div id="notice" role="status" aria-live="polite" hidden></div><div id="view"></div></main>
+<footer><span>짐픽(JimPick)</span><span>RAG 기반 개인 맞춤형 AI 여행 준비물 추천 및 누락 검사 시스템<br>여행 상태는 이 PC에 저장됩니다.</span></footer>
+</body>
+</html>
+

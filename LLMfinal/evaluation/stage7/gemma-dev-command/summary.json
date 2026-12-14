@@ -1,0 +1,48 @@
+{
+  "turn": {
+    "count": 11,
+    "intent": 8,
+    "exact": 8,
+    "schema": 11,
+    "state_correct": 7,
+    "retained": 11,
+    "unauthorized": 1,
+    "explicit_context": false,
+    "clarify_good": 0,
+    "clear_success": 3,
+    "clear_count": 6,
+    "median_s": 12.872780499979854,
+    "p95_s": 18.071194250136614
+  },
+  "omission": {
+    "count": 7,
+    "tp": 5,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.7142857142857143,
+    "recall": 1.0,
+    "f1": 0.8333333333333334,
+    "exact": 6,
+    "disallowed": 0,
+    "duplicate": 0,
+    "median_s": 12.31683799996972
+  },
+  "native": {
+    "finish": "tool_calls",
+    "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "type": "function",
+          "function": {
+            "name": "set_duration",
+            "arguments": "{\"days\":6}"
+          },
+          "id": "f0ySVWF9SHl9Z4qkF7xP9LeErNDtc5yO"
+        }
+      ]
+    },
+    "executed": false
+  }
+}

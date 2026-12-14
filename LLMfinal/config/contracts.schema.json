@@ -1,0 +1,834 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI 여행 짐싸기 도우미 레코드별 계약",
+  "$defs": {
+    "trip": {
+      "type": "object",
+      "properties": {
+        "trip_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "enum": [
+            "국내",
+            "해외"
+          ]
+        },
+        "country": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region": {
+          "type": "string"
+        },
+        "days": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 365
+        },
+        "nights": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 364
+        },
+        "season": {
+          "enum": [
+            "봄",
+            "여름",
+            "가을",
+            "겨울",
+            "미정"
+          ]
+        },
+        "purposes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "activities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "baggage": {
+          "enum": [
+            "미정",
+            "기내",
+            "위탁",
+            "혼합"
+          ]
+        },
+        "people": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "laundry": {
+          "enum": [
+            "가능",
+            "불가",
+            "미정"
+          ]
+        },
+        "special": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "excluded_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(IT[0-9]{4}|X-[0-9a-f]{32})$"
+          },
+          "uniqueItems": true
+        },
+        "user_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "pattern": "^(IT[0-9]{4}|X-[0-9a-f]{32})$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10000
+              },
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "key",
+              "name",
+              "quantity",
+              "unit"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "trip_id",
+        "scope",
+        "days"
+      ],
+      "additionalProperties": false
+    },
+    "llm": {
+      "type": "object",
+      "properties": {
+        "selected": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^IT[0-9]{4}$"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "signal": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "doc_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "version": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "chunk_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "doc_id",
+                    "version",
+                    "chunk_id",
+                    "quote"
+                  ],
+                  "additionalProperties": false
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "id",
+              "reason",
+              "signal"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        },
+        "proposed": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "signal": {
+                "type": "string",
+                "minLength": 1
+              },
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10000
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "doc_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "version": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "chunk_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "doc_id",
+                    "version",
+                    "chunk_id",
+                    "quote"
+                  ],
+                  "additionalProperties": false
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "name",
+              "reason",
+              "signal",
+              "unit",
+              "quantity"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "selected",
+        "proposed"
+      ],
+      "additionalProperties": false
+    },
+    "recommendation": {
+      "type": "object",
+      "properties": {
+        "trip_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "key": {
+          "type": "string",
+          "pattern": "^(IT[0-9]{4}|X-[0-9a-f]{32})$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "priority": {
+          "enum": [
+            "essential",
+            "conditional",
+            "optional"
+          ]
+        },
+        "required": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10000
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source": {
+          "enum": [
+            "rule",
+            "llm_catalog",
+            "llm_new",
+            "user"
+          ]
+        },
+        "used_retrieval": {
+          "type": "boolean"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "doc_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "chunk_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "quote": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "doc_id",
+              "version",
+              "chunk_id",
+              "quote"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        },
+        "support": {
+          "enum": [
+            "supported",
+            "insufficient",
+            "unverified"
+          ]
+        },
+        "status": {
+          "enum": [
+            "accepted",
+            "review",
+            "rejected"
+          ]
+        },
+        "needs_confirmation": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "trip_id",
+        "key",
+        "name",
+        "category",
+        "priority",
+        "required",
+        "unit",
+        "reason",
+        "conditions",
+        "source",
+        "used_retrieval",
+        "evidence",
+        "support",
+        "status",
+        "needs_confirmation"
+      ],
+      "additionalProperties": false
+    },
+    "document": {
+      "type": "object",
+      "properties": {
+        "doc_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "activities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "item_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^IT[0-9]{4}$"
+          },
+          "uniqueItems": true
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "doc_id",
+        "title",
+        "topic",
+        "body",
+        "conditions",
+        "activities",
+        "item_ids",
+        "author",
+        "created_version",
+        "version"
+      ],
+      "additionalProperties": false
+    },
+    "hit": {
+      "type": "object",
+      "properties": {
+        "query_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "doc_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "chunk_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rank": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10000
+        },
+        "score": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "query_id",
+        "doc_id",
+        "version",
+        "title",
+        "chunk_id",
+        "text",
+        "rank",
+        "score"
+      ],
+      "additionalProperties": false
+    },
+    "checklist": {
+      "type": "object",
+      "properties": {
+        "trip_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "key": {
+          "type": "string",
+          "pattern": "^(IT[0-9]{4}|X-[0-9a-f]{32})$"
+        },
+        "required": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "packed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "shortage": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "complete": {
+          "type": "boolean"
+        },
+        "priority": {
+          "enum": [
+            "essential",
+            "conditional",
+            "optional"
+          ]
+        },
+        "active": {
+          "type": "boolean"
+        },
+        "user_added": {
+          "type": "boolean"
+        },
+        "excluded": {
+          "type": "boolean"
+        },
+        "updated_at": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "trip_id",
+        "key",
+        "required",
+        "packed",
+        "shortage",
+        "complete",
+        "priority",
+        "active",
+        "user_added",
+        "excluded",
+        "updated_at"
+      ],
+      "additionalProperties": false
+    },
+    "change": {
+      "type": "object",
+      "properties": {
+        "trip_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "request": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "enum": [
+            "days",
+            "purposes",
+            "activities",
+            "baggage"
+          ]
+        },
+        "before": {},
+        "after": {},
+        "valid": {
+          "type": "boolean"
+        },
+        "needs_confirmation": {
+          "type": "boolean"
+        },
+        "added": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(IT[0-9]{4}|X-[0-9a-f]{32})$"
+          },
+          "uniqueItems": true
+        },
+        "removed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(IT[0-9]{4}|X-[0-9a-f]{32})$"
+          },
+          "uniqueItems": true
+        },
+        "quantity_changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "pattern": "^(IT[0-9]{4}|X-[0-9a-f]{32})$"
+              },
+              "before": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 10000
+              },
+              "after": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 10000
+              }
+            },
+            "required": [
+              "key",
+              "before",
+              "after"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        },
+        "retained": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "pattern": "^(IT[0-9]{4}|X-[0-9a-f]{32})$"
+              },
+              "packed": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 10000
+              }
+            },
+            "required": [
+              "key",
+              "packed"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "trip_id",
+        "revision",
+        "request",
+        "target",
+        "before",
+        "after",
+        "valid",
+        "needs_confirmation",
+        "added",
+        "removed",
+        "quantity_changes",
+        "retained"
+      ],
+      "additionalProperties": false
+    },
+    "proposal_review": {
+      "type": "object",
+      "properties": {
+        "trip_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "key": {
+          "type": "string",
+          "pattern": "^X-[0-9a-f]{32}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "normalized": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "signal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10000
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "duplicate_of": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(IT[0-9]{4}|X-[0-9a-f]{32})$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "condition_match": {
+          "type": "boolean"
+        },
+        "conflict": {
+          "type": "boolean"
+        },
+        "quantity_valid": {
+          "type": "boolean"
+        },
+        "safety": {
+          "enum": [
+            "clear",
+            "needs_review",
+            "blocked"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "doc_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "chunk_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "quote": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "doc_id",
+              "version",
+              "chunk_id",
+              "quote"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        },
+        "support": {
+          "enum": [
+            "supported",
+            "insufficient",
+            "unverified"
+          ]
+        },
+        "decision": {
+          "enum": [
+            "review",
+            "rejected",
+            "accepted_optional"
+          ]
+        },
+        "user_confirmed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "trip_id",
+        "key",
+        "name",
+        "normalized",
+        "reason",
+        "signal",
+        "quantity",
+        "unit",
+        "duplicate_of",
+        "condition_match",
+        "conflict",
+        "quantity_valid",
+        "safety",
+        "evidence",
+        "support",
+        "decision",
+        "user_confirmed"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

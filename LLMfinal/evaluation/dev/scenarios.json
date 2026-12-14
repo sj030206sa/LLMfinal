@@ -1,0 +1,244 @@
+[
+  {
+    "scenario_id": "D01",
+    "title": "도심 산책",
+    "trip": {
+      "trip_id": "D01",
+      "scope": "국내",
+      "country": "대한민국",
+      "region": "서울",
+      "days": 1,
+      "nights": 0,
+      "season": "봄",
+      "purposes": [
+        "관광"
+      ],
+      "activities": [
+        "도보"
+      ],
+      "baggage": "미정",
+      "people": 1,
+      "laundry": "미정",
+      "special": "오래 걸을 거라 워킹화를 챙기고 싶어요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  },
+  {
+    "scenario_id": "D02",
+    "title": "수영 부정",
+    "trip": {
+      "trip_id": "D02",
+      "scope": "해외",
+      "country": "일본",
+      "region": "",
+      "days": 5,
+      "nights": 4,
+      "season": "여름",
+      "purposes": [
+        "관광"
+      ],
+      "activities": [
+        "도보"
+      ],
+      "baggage": "미정",
+      "people": 1,
+      "laundry": "미정",
+      "special": "많이 걷지만 호텔에 수영장이 있어도 수영하지 않아요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  },
+  {
+    "scenario_id": "D03",
+    "title": "숙소 세탁",
+    "trip": {
+      "trip_id": "D03",
+      "scope": "국내",
+      "country": "대한민국",
+      "region": "부산",
+      "days": 8,
+      "nights": 7,
+      "season": "가을",
+      "purposes": [
+        "휴양"
+      ],
+      "activities": [],
+      "baggage": "미정",
+      "people": 1,
+      "laundry": "가능",
+      "special": "이틀마다 빨고 말릴 수 있어요. 속옷은 여분 한 벌까지 괜찮아요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  },
+  {
+    "scenario_id": "D04",
+    "title": "출장 발표",
+    "trip": {
+      "trip_id": "D04",
+      "scope": "해외",
+      "country": "독일",
+      "region": "",
+      "days": 3,
+      "nights": 2,
+      "season": "봄",
+      "purposes": [
+        "출장"
+      ],
+      "activities": [
+        "발표"
+      ],
+      "baggage": "미정",
+      "people": 1,
+      "laundry": "미정",
+      "special": "제 노트북으로 발표해요. 회의장에 리모컨이 있어요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  },
+  {
+    "scenario_id": "D05",
+    "title": "한랭 촬영",
+    "trip": {
+      "trip_id": "D05",
+      "scope": "국내",
+      "country": "대한민국",
+      "region": "강원",
+      "days": 2,
+      "nights": 1,
+      "season": "겨울",
+      "purposes": [
+        "관광"
+      ],
+      "activities": [
+        "사진촬영"
+      ],
+      "baggage": "미정",
+      "people": 1,
+      "laundry": "미정",
+      "special": "눈밭에서 개인 카메라로 촬영해요. 삼각대는 빌려요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  },
+  {
+    "scenario_id": "D06",
+    "title": "아동 수면",
+    "trip": {
+      "trip_id": "D06",
+      "scope": "국내",
+      "country": "대한민국",
+      "region": "제주",
+      "days": 3,
+      "nights": 2,
+      "season": "가을",
+      "purposes": [
+        "가족여행"
+      ],
+      "activities": [],
+      "baggage": "미정",
+      "people": 2,
+      "laundry": "미정",
+      "special": "아이가 낯선 곳에서는 자기 인형을 안고 자요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  },
+  {
+    "scenario_id": "D07",
+    "title": "현장 렌탈",
+    "trip": {
+      "trip_id": "D07",
+      "scope": "국내",
+      "country": "대한민국",
+      "region": "강원",
+      "days": 2,
+      "nights": 1,
+      "season": "겨울",
+      "purposes": [
+        "휴양"
+      ],
+      "activities": [
+        "스키"
+      ],
+      "baggage": "미정",
+      "people": 1,
+      "laundry": "미정",
+      "special": "부츠와 폴은 빌리고 고글은 가져가요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  },
+  {
+    "scenario_id": "D08",
+    "title": "취미 제본",
+    "trip": {
+      "trip_id": "D08",
+      "scope": "국내",
+      "country": "대한민국",
+      "region": "대전",
+      "days": 1,
+      "nights": 0,
+      "season": "봄",
+      "purposes": [
+        "체험"
+      ],
+      "activities": [],
+      "baggage": "미정",
+      "people": 1,
+      "laundry": "미정",
+      "special": "제본 수업에서 접지를 눌러 줄 본폴더를 개인 지참해요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  },
+  {
+    "scenario_id": "D09",
+    "title": "계획 미정",
+    "trip": {
+      "trip_id": "D09",
+      "scope": "해외",
+      "country": "대만",
+      "region": "",
+      "days": 3,
+      "nights": 2,
+      "season": "가을",
+      "purposes": [
+        "관광"
+      ],
+      "activities": [],
+      "baggage": "미정",
+      "people": 1,
+      "laundry": "미정",
+      "special": "물에 들어갈지는 아직 모르겠어요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  },
+  {
+    "scenario_id": "D10",
+    "title": "기차 휴식",
+    "trip": {
+      "trip_id": "D10",
+      "scope": "국내",
+      "country": "대한민국",
+      "region": "광주",
+      "days": 1,
+      "nights": 0,
+      "season": "겨울",
+      "purposes": [
+        "방문"
+      ],
+      "activities": [
+        "장거리이동"
+      ],
+      "baggage": "미정",
+      "people": 1,
+      "laundry": "미정",
+      "special": "소리가 신경 쓰여서 귀마개를 쓰고 책을 읽어요.",
+      "excluded_ids": [],
+      "user_items": []
+    }
+  }
+]

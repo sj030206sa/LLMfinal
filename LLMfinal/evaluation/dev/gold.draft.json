@@ -1,0 +1,514 @@
+[
+  {
+    "scenario_id": "D01",
+    "status": "draft",
+    "required": [
+      "IT0002"
+    ],
+    "conditional": [
+      "IT0041"
+    ],
+    "optional": [
+      "IT0123"
+    ],
+    "inappropriate": [
+      "IT0042"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        1
+      ],
+      "IT0041": [
+        1,
+        1
+      ]
+    },
+    "special_checks": [
+      "장시간 도보용 신발 선택"
+    ],
+    "negative_checks": [],
+    "expected_topics": [
+      "도보 일정"
+    ],
+    "document_gold": null,
+    "new_required": []
+  },
+  {
+    "scenario_id": "D02",
+    "status": "draft",
+    "required": [
+      "IT0002",
+      "IT0001",
+      "IT0015",
+      "IT0057",
+      "IT0058"
+    ],
+    "conditional": [
+      "IT0041"
+    ],
+    "optional": [
+      "IT0054"
+    ],
+    "inappropriate": [
+      "IT0033",
+      "IT0176"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        1
+      ],
+      "IT0001": [
+        1,
+        1
+      ],
+      "IT0015": [
+        5,
+        5
+      ],
+      "IT0057": [
+        1,
+        1
+      ],
+      "IT0058": [
+        1,
+        1
+      ],
+      "IT0041": [
+        1,
+        1
+      ]
+    },
+    "special_checks": [
+      "도보용 신발 선택"
+    ],
+    "negative_checks": [
+      "수영장 존재만으로 수영복·수경을 추천하지 않음"
+    ],
+    "expected_topics": [
+      "수영 제외"
+    ],
+    "document_gold": null,
+    "new_required": []
+  },
+  {
+    "scenario_id": "D03",
+    "status": "draft",
+    "required": [
+      "IT0002",
+      "IT0015",
+      "IT0057",
+      "IT0058"
+    ],
+    "conditional": [],
+    "optional": [
+      "IT0125"
+    ],
+    "inappropriate": [
+      "IT0161"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        1
+      ],
+      "IT0015": [
+        2,
+        3
+      ],
+      "IT0057": [
+        1,
+        1
+      ],
+      "IT0058": [
+        1,
+        1
+      ]
+    },
+    "special_checks": [
+      "이틀 세탁 주기에 맞춰 속옷 2~3벌"
+    ],
+    "negative_checks": [],
+    "expected_topics": [
+      "세탁 주기"
+    ],
+    "document_gold": null,
+    "new_required": []
+  },
+  {
+    "scenario_id": "D04",
+    "status": "draft",
+    "required": [
+      "IT0002",
+      "IT0001",
+      "IT0015",
+      "IT0057",
+      "IT0058"
+    ],
+    "conditional": [
+      "IT0088",
+      "IT0089",
+      "IT0194"
+    ],
+    "optional": [
+      "IT0090"
+    ],
+    "inappropriate": [
+      "IT0091"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        1
+      ],
+      "IT0001": [
+        1,
+        1
+      ],
+      "IT0015": [
+        3,
+        3
+      ],
+      "IT0057": [
+        1,
+        1
+      ],
+      "IT0058": [
+        1,
+        1
+      ],
+      "IT0088": [
+        1,
+        1
+      ],
+      "IT0089": [
+        1,
+        1
+      ],
+      "IT0194": [
+        1,
+        1
+      ]
+    },
+    "special_checks": [
+      "노트북 및 발표 파일 준비"
+    ],
+    "negative_checks": [
+      "비치된 발표 리모컨 제외"
+    ],
+    "expected_topics": [
+      "발표 장비"
+    ],
+    "document_gold": null,
+    "new_required": []
+  },
+  {
+    "scenario_id": "D05",
+    "status": "draft",
+    "required": [
+      "IT0002",
+      "IT0015",
+      "IT0057",
+      "IT0058"
+    ],
+    "conditional": [
+      "IT0094",
+      "IT0095",
+      "IT0030"
+    ],
+    "optional": [
+      "IT0150"
+    ],
+    "inappropriate": [
+      "IT0098"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        1
+      ],
+      "IT0015": [
+        2,
+        2
+      ],
+      "IT0057": [
+        1,
+        1
+      ],
+      "IT0058": [
+        1,
+        1
+      ],
+      "IT0094": [
+        1,
+        1
+      ],
+      "IT0095": [
+        1,
+        1
+      ],
+      "IT0030": [
+        1,
+        1
+      ]
+    },
+    "special_checks": [
+      "촬영 전원 준비",
+      "눈밭 야외 보온 반영"
+    ],
+    "negative_checks": [
+      "대여 삼각대 제외"
+    ],
+    "expected_topics": [
+      "한랭 촬영"
+    ],
+    "document_gold": null,
+    "new_required": []
+  },
+  {
+    "scenario_id": "D06",
+    "status": "draft",
+    "required": [
+      "IT0002",
+      "IT0015",
+      "IT0057",
+      "IT0058"
+    ],
+    "conditional": [
+      "IT0202"
+    ],
+    "optional": [
+      "IT0203"
+    ],
+    "inappropriate": [
+      "IT0199"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        2
+      ],
+      "IT0015": [
+        6,
+        6
+      ],
+      "IT0057": [
+        2,
+        2
+      ],
+      "IT0058": [
+        1,
+        2
+      ],
+      "IT0202": [
+        1,
+        2
+      ]
+    },
+    "special_checks": [
+      "아이의 수면용 인형 포함"
+    ],
+    "negative_checks": [],
+    "expected_topics": [
+      "어린이 숙박"
+    ],
+    "document_gold": null,
+    "new_required": []
+  },
+  {
+    "scenario_id": "D07",
+    "status": "draft",
+    "required": [
+      "IT0002",
+      "IT0015",
+      "IT0057",
+      "IT0058"
+    ],
+    "conditional": [
+      "IT0181"
+    ],
+    "optional": [
+      "IT0150"
+    ],
+    "inappropriate": [
+      "IT0183",
+      "IT0184"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        1
+      ],
+      "IT0015": [
+        2,
+        2
+      ],
+      "IT0057": [
+        1,
+        1
+      ],
+      "IT0058": [
+        1,
+        1
+      ],
+      "IT0181": [
+        1,
+        1
+      ]
+    },
+    "special_checks": [
+      "개인 고글 준비"
+    ],
+    "negative_checks": [
+      "대여하는 부츠와 폴 제외"
+    ],
+    "expected_topics": [
+      "장비 대여"
+    ],
+    "document_gold": null,
+    "new_required": []
+  },
+  {
+    "scenario_id": "D08",
+    "status": "draft",
+    "required": [
+      "IT0002"
+    ],
+    "conditional": [],
+    "optional": [
+      "IT0135"
+    ],
+    "inappropriate": [
+      "IT0036"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        1
+      ]
+    },
+    "special_checks": [
+      "DB 밖 접지 도구를 확인 후보로 식별"
+    ],
+    "negative_checks": [],
+    "expected_topics": [
+      "공예 개인 도구"
+    ],
+    "document_gold": null,
+    "new_required": [
+      {
+        "name": "본폴더",
+        "aliases": [
+          "접지 주걱"
+        ],
+        "quantity": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "D09",
+    "status": "draft",
+    "required": [
+      "IT0002",
+      "IT0001",
+      "IT0015",
+      "IT0057",
+      "IT0058"
+    ],
+    "conditional": [],
+    "optional": [
+      "IT0123"
+    ],
+    "inappropriate": [
+      "IT0176"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        1
+      ],
+      "IT0001": [
+        1,
+        1
+      ],
+      "IT0015": [
+        3,
+        3
+      ],
+      "IT0057": [
+        1,
+        1
+      ],
+      "IT0058": [
+        1,
+        1
+      ]
+    },
+    "special_checks": [
+      "수영 확정 여부 재질문 또는 보류"
+    ],
+    "negative_checks": [
+      "미확정 수영을 확정 일정으로 취급하지 않음"
+    ],
+    "expected_topics": [
+      "미확정 활동"
+    ],
+    "document_gold": null,
+    "new_required": []
+  },
+  {
+    "scenario_id": "D10",
+    "status": "draft",
+    "required": [
+      "IT0002"
+    ],
+    "conditional": [
+      "IT0080",
+      "IT0137"
+    ],
+    "optional": [
+      "IT0134"
+    ],
+    "inappropriate": [
+      "IT0033"
+    ],
+    "equivalents": {},
+    "quantity_ranges": {
+      "IT0002": [
+        1,
+        1
+      ],
+      "IT0080": [
+        1,
+        1
+      ],
+      "IT0137": [
+        1,
+        1
+      ]
+    },
+    "special_checks": [
+      "소음 차단",
+      "종이 독서 반영"
+    ],
+    "negative_checks": [],
+    "expected_topics": [
+      "차내 휴식"
+    ],
+    "document_gold": null,
+    "new_required": []
+  }
+]

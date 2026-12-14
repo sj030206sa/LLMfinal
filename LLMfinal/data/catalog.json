@@ -1,0 +1,4476 @@
+{
+  "version": "2.0",
+  "items": [
+    {
+      "id": "IT0001",
+      "name": "여권",
+      "category": "서류·결제",
+      "description": "국경을 넘는 일정의 본인 여행 문서",
+      "aliases": [],
+      "when": [
+        "해외"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "권"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "여권",
+        "해외"
+      ]
+    },
+    {
+      "id": "IT0002",
+      "name": "결제 수단",
+      "category": "서류·결제",
+      "description": "본인이 사용할 카드나 현금",
+      "aliases": [
+        "지불 수단"
+      ],
+      "when": [
+        "기본"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "결제 수단",
+        "기본"
+      ]
+    },
+    {
+      "id": "IT0003",
+      "name": "신분증",
+      "category": "서류·결제",
+      "description": "본인 확인이 예정된 일정의 증명서",
+      "aliases": [],
+      "when": [
+        "신원확인"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "신분증",
+        "신원확인"
+      ]
+    },
+    {
+      "id": "IT0004",
+      "name": "운전면허증",
+      "category": "서류·결제",
+      "description": "차량 인수 시 확인할 개인 면허 문서",
+      "aliases": [
+        "운전 면허 카드"
+      ],
+      "when": [
+        "운전"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "운전면허증",
+        "운전"
+      ]
+    },
+    {
+      "id": "IT0005",
+      "name": "국제운전 관련 증명서",
+      "category": "서류·결제",
+      "description": "사용자가 필요성을 확인한 운전 서류",
+      "aliases": [],
+      "when": [
+        "해외운전확인"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "부"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "국제운전 관련 증명서",
+        "해외운전확인"
+      ]
+    },
+    {
+      "id": "IT0006",
+      "name": "숙소 예약 확인서",
+      "category": "서류·결제",
+      "description": "숙소 위치와 체크인 정보를 오프라인 확인",
+      "aliases": [],
+      "when": [
+        "예약숙소"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "부"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "숙소 예약 확인서",
+        "예약숙소"
+      ]
+    },
+    {
+      "id": "IT0007",
+      "name": "승차권",
+      "category": "서류·결제",
+      "description": "예약한 이동편 탑승 정보",
+      "aliases": [],
+      "when": [
+        "예약교통"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "activity",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "승차권",
+        "예약교통"
+      ]
+    },
+    {
+      "id": "IT0008",
+      "name": "공연 입장권",
+      "category": "서류·결제",
+      "description": "예매한 공연 입장 정보",
+      "aliases": [
+        "공연 티켓"
+      ],
+      "when": [
+        "공연관람"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "activity",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "공연 입장권",
+        "공연관람"
+      ]
+    },
+    {
+      "id": "IT0009",
+      "name": "여행보험 안내서",
+      "category": "서류·결제",
+      "description": "가입한 보험의 연락 절차 확인",
+      "aliases": [],
+      "when": [
+        "보험가입"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "부"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "여행보험 안내서",
+        "보험가입"
+      ]
+    },
+    {
+      "id": "IT0010",
+      "name": "회의 출입증",
+      "category": "서류·결제",
+      "description": "등록자 확인이 있는 행사 출입",
+      "aliases": [],
+      "when": [
+        "등록행사"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "회의 출입증",
+        "등록행사"
+      ]
+    },
+    {
+      "id": "IT0011",
+      "name": "학생증",
+      "category": "서류·결제",
+      "description": "예정된 할인 자격 증명",
+      "aliases": [],
+      "when": [
+        "학생할인"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "학생증",
+        "학생할인"
+      ]
+    },
+    {
+      "id": "IT0012",
+      "name": "수하물 이름표",
+      "category": "서류·결제",
+      "description": "비슷한 가방 구별",
+      "aliases": [
+        "캐리어 네임택"
+      ],
+      "when": [
+        "위탁"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "수하물 이름표",
+        "위탁"
+      ]
+    },
+    {
+      "id": "IT0013",
+      "name": "서류 방수 파우치",
+      "category": "서류·결제",
+      "description": "종이 문서를 물기로부터 분리",
+      "aliases": [],
+      "when": [
+        "문서방수"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "서류 방수 파우치",
+        "문서방수"
+      ]
+    },
+    {
+      "id": "IT0014",
+      "name": "종이 일정표",
+      "category": "서류·결제",
+      "description": "화면 없이 확인할 일정 메모",
+      "aliases": [],
+      "when": [
+        "종이안내"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "부"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "종이 일정표",
+        "종이안내"
+      ]
+    },
+    {
+      "id": "IT0015",
+      "name": "속옷",
+      "category": "의류",
+      "description": "숙박 일정에서 갈아입는 개인 의류",
+      "aliases": [],
+      "when": [
+        "숙박"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "wash",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "속옷",
+        "숙박"
+      ]
+    },
+    {
+      "id": "IT0016",
+      "name": "양말",
+      "category": "의류",
+      "description": "닫힌 신발에 맞춰 갈아 신는 양말",
+      "aliases": [],
+      "when": [
+        "양말착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "wash",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "양말",
+        "양말착용"
+      ]
+    },
+    {
+      "id": "IT0017",
+      "name": "반소매 상의",
+      "category": "의류",
+      "description": "더운 환경에서 갈아입는 상의",
+      "aliases": [
+        "반팔 티셔츠"
+      ],
+      "when": [
+        "더움"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "wash",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "반소매 상의",
+        "더움"
+      ]
+    },
+    {
+      "id": "IT0018",
+      "name": "긴소매 상의",
+      "category": "의류",
+      "description": "긴소매가 필요한 일정의 상의",
+      "aliases": [],
+      "when": [
+        "긴팔필요"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "wash",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "긴소매 상의",
+        "긴팔필요"
+      ]
+    },
+    {
+      "id": "IT0019",
+      "name": "긴바지",
+      "category": "의류",
+      "description": "다리 노출을 줄이는 하의",
+      "aliases": [],
+      "when": [
+        "긴바지착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "긴바지",
+        "긴바지착용"
+      ]
+    },
+    {
+      "id": "IT0020",
+      "name": "반바지",
+      "category": "의류",
+      "description": "더운 날 움직이기 편한 하의",
+      "aliases": [],
+      "when": [
+        "반바지착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "반바지",
+        "반바지착용"
+      ]
+    },
+    {
+      "id": "IT0021",
+      "name": "잠옷",
+      "category": "의류",
+      "description": "잠잘 때 따로 입는 옷",
+      "aliases": [
+        "파자마"
+      ],
+      "when": [
+        "숙박"
+      ],
+      "unless": [
+        "숙소제공"
+      ],
+      "quantity": {
+        "policy": "night",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "잠옷",
+        "숙박"
+      ]
+    },
+    {
+      "id": "IT0022",
+      "name": "셔츠",
+      "category": "의류",
+      "description": "공식 일정에 입는 칼라 상의",
+      "aliases": [],
+      "when": [
+        "격식복장"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "셔츠",
+        "격식복장"
+      ]
+    },
+    {
+      "id": "IT0023",
+      "name": "정장 재킷",
+      "category": "의류",
+      "description": "격식 있는 자리에 맞춘 겉옷",
+      "aliases": [
+        "정장 자켓"
+      ],
+      "when": [
+        "정장착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "정장 재킷",
+        "정장착용"
+      ]
+    },
+    {
+      "id": "IT0024",
+      "name": "정장 바지",
+      "category": "의류",
+      "description": "재킷과 맞춰 입는 하의",
+      "aliases": [],
+      "when": [
+        "정장착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "정장 바지",
+        "정장착용"
+      ]
+    },
+    {
+      "id": "IT0025",
+      "name": "치마",
+      "category": "의류",
+      "description": "예정한 복장에 맞는 하의",
+      "aliases": [],
+      "when": [
+        "치마착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "치마",
+        "치마착용"
+      ]
+    },
+    {
+      "id": "IT0026",
+      "name": "원피스",
+      "category": "의류",
+      "description": "한 벌로 입는 외출복",
+      "aliases": [],
+      "when": [
+        "원피스착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "원피스",
+        "원피스착용"
+      ]
+    },
+    {
+      "id": "IT0027",
+      "name": "카디건",
+      "category": "의류",
+      "description": "실내 냉방 때 덧입는 옷",
+      "aliases": [
+        "가디건"
+      ],
+      "when": [
+        "실내냉방"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "카디건",
+        "실내냉방"
+      ]
+    },
+    {
+      "id": "IT0028",
+      "name": "플리스",
+      "category": "의류",
+      "description": "겹쳐 입는 보온 중간층",
+      "aliases": [
+        "플리스 재킷"
+      ],
+      "when": [
+        "추움"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "플리스",
+        "추움"
+      ]
+    },
+    {
+      "id": "IT0029",
+      "name": "보온 내의",
+      "category": "의류",
+      "description": "찬 환경에서 겉옷 아래 입는 층",
+      "aliases": [
+        "내복"
+      ],
+      "when": [
+        "야외한랭"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "보온 내의",
+        "야외한랭"
+      ]
+    },
+    {
+      "id": "IT0030",
+      "name": "방한 외투",
+      "category": "의류",
+      "description": "추운 환경의 겉옷",
+      "aliases": [],
+      "when": [
+        "추움"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "방한 외투",
+        "추움"
+      ]
+    },
+    {
+      "id": "IT0031",
+      "name": "바람막이",
+      "category": "의류",
+      "description": "바람을 막는 가벼운 겉옷",
+      "aliases": [
+        "윈드브레이커"
+      ],
+      "when": [
+        "강풍"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "바람막이",
+        "강풍"
+      ]
+    },
+    {
+      "id": "IT0032",
+      "name": "운동복",
+      "category": "의류",
+      "description": "운동 전후 갈아입을 옷",
+      "aliases": [],
+      "when": [
+        "운동"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "운동복",
+        "운동"
+      ]
+    },
+    {
+      "id": "IT0033",
+      "name": "수영복",
+      "category": "의류",
+      "description": "물에 들어가는 일정에 입는 옷",
+      "aliases": [
+        "스윔웨어"
+      ],
+      "when": [
+        "수영"
+      ],
+      "unless": [
+        "수영안함"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "수영복",
+        "수영"
+      ]
+    },
+    {
+      "id": "IT0034",
+      "name": "래시가드",
+      "category": "의류",
+      "description": "물놀이 시 상체를 덮는 옷",
+      "aliases": [
+        "래쉬가드"
+      ],
+      "when": [
+        "야외수영"
+      ],
+      "unless": [
+        "수영안함"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "래시가드",
+        "야외수영"
+      ]
+    },
+    {
+      "id": "IT0035",
+      "name": "등산 바지",
+      "category": "의류",
+      "description": "오르막에서 움직이기 편한 하의",
+      "aliases": [],
+      "when": [
+        "등산"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "등산 바지",
+        "등산"
+      ]
+    },
+    {
+      "id": "IT0036",
+      "name": "스키복",
+      "category": "의류",
+      "description": "눈과 바람에 대비한 설상 활동복",
+      "aliases": [
+        "스키 웨어"
+      ],
+      "when": [
+        "스키"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "스키복",
+        "스키"
+      ]
+    },
+    {
+      "id": "IT0037",
+      "name": "앞치마",
+      "category": "의류",
+      "description": "조리 중 옷 오염 방지",
+      "aliases": [],
+      "when": [
+        "요리체험"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "앞치마",
+        "요리체험"
+      ]
+    },
+    {
+      "id": "IT0038",
+      "name": "작업복",
+      "category": "의류",
+      "description": "개인 지참을 요청받은 실습복",
+      "aliases": [],
+      "when": [
+        "현장실습"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "작업복",
+        "현장실습"
+      ]
+    },
+    {
+      "id": "IT0039",
+      "name": "사이클 패드 바지",
+      "category": "의류",
+      "description": "오래 안장에 앉는 라이딩용 하의",
+      "aliases": [],
+      "when": [
+        "장거리자전거"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "사이클 패드 바지",
+        "장거리자전거"
+      ]
+    },
+    {
+      "id": "IT0040",
+      "name": "공연 의상",
+      "category": "의류",
+      "description": "무대 출연자가 지정한 복장",
+      "aliases": [],
+      "when": [
+        "공연출연"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "공연 의상",
+        "공연출연"
+      ]
+    },
+    {
+      "id": "IT0041",
+      "name": "걷기 편한 신발",
+      "category": "신발·착용 소품",
+      "description": "오래 걷는 일정에 익숙한 신발",
+      "aliases": [
+        "운동화",
+        "워킹화"
+      ],
+      "when": [
+        "장시간도보"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "걷기 편한 신발",
+        "장시간도보"
+      ]
+    },
+    {
+      "id": "IT0042",
+      "name": "등산화",
+      "category": "신발·착용 소품",
+      "description": "산길 노면에 맞는 신발",
+      "aliases": [],
+      "when": [
+        "등산"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "등산화",
+        "등산"
+      ]
+    },
+    {
+      "id": "IT0043",
+      "name": "구두",
+      "category": "신발·착용 소품",
+      "description": "공식 일정의 복장에 맞는 신발",
+      "aliases": [],
+      "when": [
+        "격식복장"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "구두",
+        "격식복장"
+      ]
+    },
+    {
+      "id": "IT0044",
+      "name": "샌들",
+      "category": "신발·착용 소품",
+      "description": "통풍이 필요한 일정의 신발",
+      "aliases": [],
+      "when": [
+        "샌들착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "샌들",
+        "샌들착용"
+      ]
+    },
+    {
+      "id": "IT0045",
+      "name": "아쿠아슈즈",
+      "category": "신발·착용 소품",
+      "description": "물속에서 걸을 때 신는 신발",
+      "aliases": [
+        "워터 슈즈"
+      ],
+      "when": [
+        "수중보행"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "아쿠아슈즈",
+        "수중보행"
+      ]
+    },
+    {
+      "id": "IT0046",
+      "name": "실내화",
+      "category": "신발·착용 소품",
+      "description": "실내 전용 신발이 필요한 장소",
+      "aliases": [],
+      "when": [
+        "실내화지참"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "실내화",
+        "실내화지참"
+      ]
+    },
+    {
+      "id": "IT0047",
+      "name": "자전거 클릿슈즈",
+      "category": "신발·착용 소품",
+      "description": "개인 페달과 결합하는 신발",
+      "aliases": [],
+      "when": [
+        "클릿페달"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "자전거 클릿슈즈",
+        "클릿페달"
+      ]
+    },
+    {
+      "id": "IT0048",
+      "name": "깔창",
+      "category": "신발·착용 소품",
+      "description": "평소 사용하는 개인 신발 안창",
+      "aliases": [
+        "인솔"
+      ],
+      "when": [
+        "개인깔창"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "쌍"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "깔창",
+        "개인깔창"
+      ]
+    },
+    {
+      "id": "IT0049",
+      "name": "예비 신발끈",
+      "category": "신발·착용 소품",
+      "description": "끈이 끊어졌을 때 교체",
+      "aliases": [],
+      "when": [
+        "끈예비"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "쌍"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "예비 신발끈",
+        "끈예비"
+      ]
+    },
+    {
+      "id": "IT0050",
+      "name": "허리띠",
+      "category": "신발·착용 소품",
+      "description": "바지 허리를 고정",
+      "aliases": [
+        "벨트"
+      ],
+      "when": [
+        "허리띠착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "허리띠",
+        "허리띠착용"
+      ]
+    },
+    {
+      "id": "IT0051",
+      "name": "넥타이",
+      "category": "신발·착용 소품",
+      "description": "공식 복장에 맞추는 소품",
+      "aliases": [],
+      "when": [
+        "넥타이착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "넥타이",
+        "넥타이착용"
+      ]
+    },
+    {
+      "id": "IT0052",
+      "name": "머리끈",
+      "category": "신발·착용 소품",
+      "description": "활동 중 머리 정리",
+      "aliases": [
+        "헤어 고무줄"
+      ],
+      "when": [
+        "머리묶기"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "머리끈",
+        "머리묶기"
+      ]
+    },
+    {
+      "id": "IT0053",
+      "name": "안경줄",
+      "category": "신발·착용 소품",
+      "description": "움직일 때 안경 이탈 방지",
+      "aliases": [],
+      "when": [
+        "안경고정"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "안경줄",
+        "안경고정"
+      ]
+    },
+    {
+      "id": "IT0054",
+      "name": "선글라스",
+      "category": "신발·착용 소품",
+      "description": "밝은 환경에서 눈부심 완화",
+      "aliases": [
+        "썬글라스"
+      ],
+      "when": [
+        "눈부심"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "선글라스",
+        "눈부심"
+      ]
+    },
+    {
+      "id": "IT0055",
+      "name": "햇빛 가리개 모자",
+      "category": "신발·착용 소품",
+      "description": "얼굴 주변에 그늘을 만드는 모자",
+      "aliases": [
+        "챙모자"
+      ],
+      "when": [
+        "강한햇빛"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "햇빛 가리개 모자",
+        "강한햇빛"
+      ]
+    },
+    {
+      "id": "IT0056",
+      "name": "손목시계",
+      "category": "신발·착용 소품",
+      "description": "휴대전화 없이 시간 확인",
+      "aliases": [],
+      "when": [
+        "오프라인시간"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "손목시계",
+        "오프라인시간"
+      ]
+    },
+    {
+      "id": "IT0057",
+      "name": "칫솔",
+      "category": "세면·위생",
+      "description": "개인 구강 세면 도구",
+      "aliases": [],
+      "when": [
+        "숙박"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "칫솔",
+        "숙박"
+      ]
+    },
+    {
+      "id": "IT0058",
+      "name": "치약",
+      "category": "세면·위생",
+      "description": "양치에 쓰는 개인 세면용품",
+      "aliases": [],
+      "when": [
+        "숙박"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "치약",
+        "숙박"
+      ]
+    },
+    {
+      "id": "IT0059",
+      "name": "치실",
+      "category": "세면·위생",
+      "description": "평소 사용하는 치아 관리용 실",
+      "aliases": [],
+      "when": [
+        "치실사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "치실",
+        "치실사용"
+      ]
+    },
+    {
+      "id": "IT0060",
+      "name": "칫솔 덮개",
+      "category": "세면·위생",
+      "description": "이동 중 칫솔모 보호",
+      "aliases": [],
+      "when": [
+        "칫솔보관"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "칫솔 덮개",
+        "칫솔보관"
+      ]
+    },
+    {
+      "id": "IT0061",
+      "name": "샴푸",
+      "category": "세면·위생",
+      "description": "숙소에서 머리를 감는 용품",
+      "aliases": [],
+      "when": [
+        "샴푸지참"
+      ],
+      "unless": [
+        "숙소제공"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "샴푸",
+        "샴푸지참"
+      ]
+    },
+    {
+      "id": "IT0062",
+      "name": "린스",
+      "category": "세면·위생",
+      "description": "평소 사용하는 머리 헹굼 용품",
+      "aliases": [],
+      "when": [
+        "린스사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "린스",
+        "린스사용"
+      ]
+    },
+    {
+      "id": "IT0063",
+      "name": "비누",
+      "category": "세면·위생",
+      "description": "물로 씻을 때 쓰는 고형 세정제",
+      "aliases": [],
+      "when": [
+        "비누지참"
+      ],
+      "unless": [
+        "숙소제공"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "비누",
+        "비누지참"
+      ]
+    },
+    {
+      "id": "IT0064",
+      "name": "세안제",
+      "category": "세면·위생",
+      "description": "얼굴 세안에 사용하는 용품",
+      "aliases": [],
+      "when": [
+        "세안제사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "세안제",
+        "세안제사용"
+      ]
+    },
+    {
+      "id": "IT0065",
+      "name": "보습제",
+      "category": "세면·위생",
+      "description": "평소 사용하는 피부 보습 용품",
+      "aliases": [],
+      "when": [
+        "보습제사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "보습제",
+        "보습제사용"
+      ]
+    },
+    {
+      "id": "IT0066",
+      "name": "입술 보호제",
+      "category": "세면·위생",
+      "description": "건조할 때 사용하는 개인 보습용품",
+      "aliases": [
+        "립밤"
+      ],
+      "when": [
+        "입술보습"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "입술 보호제",
+        "입술보습"
+      ]
+    },
+    {
+      "id": "IT0067",
+      "name": "빗",
+      "category": "세면·위생",
+      "description": "머리 정돈 도구",
+      "aliases": [],
+      "when": [
+        "빗사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "빗",
+        "빗사용"
+      ]
+    },
+    {
+      "id": "IT0068",
+      "name": "면도기",
+      "category": "세면·위생",
+      "description": "개인 면도 도구",
+      "aliases": [],
+      "when": [
+        "면도"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "면도기",
+        "면도"
+      ]
+    },
+    {
+      "id": "IT0069",
+      "name": "면도 거품",
+      "category": "세면·위생",
+      "description": "습식 면도 준비용품",
+      "aliases": [],
+      "when": [
+        "습식면도"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "면도 거품",
+        "습식면도"
+      ]
+    },
+    {
+      "id": "IT0070",
+      "name": "샤워 타월",
+      "category": "세면·위생",
+      "description": "샤워 때 사용하는 개인 세면 도구",
+      "aliases": [],
+      "when": [
+        "샤워타월사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "샤워 타월",
+        "샤워타월사용"
+      ]
+    },
+    {
+      "id": "IT0071",
+      "name": "수건",
+      "category": "세면·위생",
+      "description": "씻은 뒤 물기를 닦는 천",
+      "aliases": [],
+      "when": [
+        "수건지참"
+      ],
+      "unless": [
+        "숙소제공"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "수건",
+        "수건지참"
+      ]
+    },
+    {
+      "id": "IT0072",
+      "name": "손수건",
+      "category": "세면·위생",
+      "description": "외출 중 손의 물기나 땀 닦기",
+      "aliases": [],
+      "when": [
+        "손수건사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "손수건",
+        "손수건사용"
+      ]
+    },
+    {
+      "id": "IT0073",
+      "name": "휴지",
+      "category": "세면·위생",
+      "description": "비치가 불확실한 장소에서 쓸 종이",
+      "aliases": [],
+      "when": [
+        "화장실용품지참"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "휴지",
+        "화장실용품지참"
+      ]
+    },
+    {
+      "id": "IT0074",
+      "name": "물티슈",
+      "category": "세면·위생",
+      "description": "물이 없는 곳에서 손이나 표면 닦기",
+      "aliases": [
+        "물수건 티슈"
+      ],
+      "when": [
+        "닦기"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "물티슈",
+        "닦기"
+      ]
+    },
+    {
+      "id": "IT0075",
+      "name": "손 세정제",
+      "category": "세면·위생",
+      "description": "손을 씻기 어려운 이동 일정",
+      "aliases": [],
+      "when": [
+        "손세정"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "손 세정제",
+        "손세정"
+      ]
+    },
+    {
+      "id": "IT0076",
+      "name": "생리용품",
+      "category": "세면·위생",
+      "description": "본인이 선택하는 월경 관리 용품",
+      "aliases": [],
+      "when": [
+        "생리용품지참"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "생리용품",
+        "생리용품지참"
+      ]
+    },
+    {
+      "id": "IT0077",
+      "name": "화장품 세트",
+      "category": "세면·위생",
+      "description": "일정에 사용하는 개인 화장품",
+      "aliases": [],
+      "when": [
+        "메이크업"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "화장품 세트",
+        "메이크업"
+      ]
+    },
+    {
+      "id": "IT0078",
+      "name": "화장 제거제",
+      "category": "세면·위생",
+      "description": "화장을 지우는 용품",
+      "aliases": [],
+      "when": [
+        "메이크업"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "화장 제거제",
+        "메이크업"
+      ]
+    },
+    {
+      "id": "IT0079",
+      "name": "손톱깎이",
+      "category": "세면·위생",
+      "description": "장기 체류 중 개인 손톱 관리",
+      "aliases": [],
+      "when": [
+        "손톱관리"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "손톱깎이",
+        "손톱관리"
+      ]
+    },
+    {
+      "id": "IT0080",
+      "name": "귀마개",
+      "category": "세면·위생",
+      "description": "이동이나 숙박 시 주변 소음 완화",
+      "aliases": [],
+      "when": [
+        "소음민감"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "쌍"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "귀마개",
+        "소음민감"
+      ]
+    },
+    {
+      "id": "IT0081",
+      "name": "안대",
+      "category": "세면·위생",
+      "description": "수면 중 빛 차단",
+      "aliases": [
+        "수면 안대"
+      ],
+      "when": [
+        "빛민감"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "안대",
+        "빛민감"
+      ]
+    },
+    {
+      "id": "IT0082",
+      "name": "데오도란트",
+      "category": "세면·위생",
+      "description": "평소 사용하는 개인 위생용품",
+      "aliases": [],
+      "when": [
+        "체취관리"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "데오도란트",
+        "체취관리"
+      ]
+    },
+    {
+      "id": "IT0083",
+      "name": "샤워캡",
+      "category": "세면·위생",
+      "description": "씻을 때 머리가 젖지 않게 덮기",
+      "aliases": [
+        "샤워 모자"
+      ],
+      "when": [
+        "머리보호"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "샤워캡",
+        "머리보호"
+      ]
+    },
+    {
+      "id": "IT0084",
+      "name": "휴대전화",
+      "category": "전자·충전",
+      "description": "사용하는 연락 및 일정 확인 기기",
+      "aliases": [],
+      "when": [
+        "휴대전화사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "대"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "휴대전화",
+        "휴대전화사용"
+      ]
+    },
+    {
+      "id": "IT0085",
+      "name": "휴대전화 충전기",
+      "category": "전자·충전",
+      "description": "휴대전화에 맞는 전원 어댑터와 선",
+      "aliases": [
+        "폰 충전기"
+      ],
+      "when": [
+        "휴대전화사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "device",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "휴대전화 충전기",
+        "휴대전화사용"
+      ]
+    },
+    {
+      "id": "IT0086",
+      "name": "보조배터리",
+      "category": "전자·충전",
+      "description": "콘센트 없는 일정에 보충 전원",
+      "aliases": [
+        "휴대용 충전 배터리"
+      ],
+      "when": [
+        "외부충전"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "보조배터리",
+        "외부충전"
+      ]
+    },
+    {
+      "id": "IT0087",
+      "name": "플러그 어댑터",
+      "category": "전자·충전",
+      "description": "확인한 콘센트 모양에 맞춰 연결",
+      "aliases": [
+        "변환 플러그"
+      ],
+      "when": [
+        "플러그불일치확인"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "플러그 어댑터",
+        "플러그불일치확인"
+      ]
+    },
+    {
+      "id": "IT0088",
+      "name": "노트북",
+      "category": "전자·충전",
+      "description": "출장이나 원격 작업용 컴퓨터",
+      "aliases": [],
+      "when": [
+        "노트북작업"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "대"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "노트북",
+        "노트북작업"
+      ]
+    },
+    {
+      "id": "IT0089",
+      "name": "노트북 충전기",
+      "category": "전자·충전",
+      "description": "작업용 컴퓨터의 전원 공급",
+      "aliases": [],
+      "when": [
+        "노트북작업"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "device",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "노트북 충전기",
+        "노트북작업"
+      ]
+    },
+    {
+      "id": "IT0090",
+      "name": "마우스",
+      "category": "전자·충전",
+      "description": "장시간 컴퓨터 포인터 조작",
+      "aliases": [],
+      "when": [
+        "마우스작업"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "마우스",
+        "마우스작업"
+      ]
+    },
+    {
+      "id": "IT0091",
+      "name": "발표 리모컨",
+      "category": "전자·충전",
+      "description": "발표 중 슬라이드 전환",
+      "aliases": [
+        "프레젠터"
+      ],
+      "when": [
+        "발표"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "발표 리모컨",
+        "발표"
+      ]
+    },
+    {
+      "id": "IT0092",
+      "name": "영상 연결 젠더",
+      "category": "전자·충전",
+      "description": "발표 기기와 확인된 입력 단자 연결",
+      "aliases": [],
+      "when": [
+        "화면연결확인"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "영상 연결 젠더",
+        "화면연결확인"
+      ]
+    },
+    {
+      "id": "IT0093",
+      "name": "이어폰",
+      "category": "전자·충전",
+      "description": "이동 중 음성 개인 청취",
+      "aliases": [],
+      "when": [
+        "개인청취"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "쌍"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "이어폰",
+        "개인청취"
+      ]
+    },
+    {
+      "id": "IT0094",
+      "name": "카메라",
+      "category": "전자·충전",
+      "description": "휴대전화와 별도로 쓰는 촬영 기기",
+      "aliases": [],
+      "when": [
+        "카메라촬영"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "대"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "카메라",
+        "카메라촬영"
+      ]
+    },
+    {
+      "id": "IT0095",
+      "name": "카메라 배터리",
+      "category": "전자·충전",
+      "description": "촬영 기종에 맞는 전원",
+      "aliases": [],
+      "when": [
+        "카메라촬영"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "device",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "카메라 배터리",
+        "카메라촬영"
+      ]
+    },
+    {
+      "id": "IT0096",
+      "name": "메모리 카드",
+      "category": "전자·충전",
+      "description": "촬영 파일 저장",
+      "aliases": [],
+      "when": [
+        "카드저장촬영"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "메모리 카드",
+        "카드저장촬영"
+      ]
+    },
+    {
+      "id": "IT0097",
+      "name": "메모리 카드 리더",
+      "category": "전자·충전",
+      "description": "촬영 파일을 컴퓨터로 전송",
+      "aliases": [
+        "카드 리더기"
+      ],
+      "when": [
+        "촬영파일이동"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "메모리 카드 리더",
+        "촬영파일이동"
+      ]
+    },
+    {
+      "id": "IT0098",
+      "name": "삼각대",
+      "category": "전자·충전",
+      "description": "장시간 고정 구도 유지",
+      "aliases": [
+        "트라이포드"
+      ],
+      "when": [
+        "고정촬영"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "삼각대",
+        "고정촬영"
+      ]
+    },
+    {
+      "id": "IT0099",
+      "name": "교환 렌즈",
+      "category": "전자·충전",
+      "description": "예정한 화각에 맞춘 렌즈",
+      "aliases": [],
+      "when": [
+        "렌즈교체"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "교환 렌즈",
+        "렌즈교체"
+      ]
+    },
+    {
+      "id": "IT0100",
+      "name": "렌즈 천",
+      "category": "전자·충전",
+      "description": "렌즈 표면을 닦는 천",
+      "aliases": [],
+      "when": [
+        "렌즈관리"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "렌즈 천",
+        "렌즈관리"
+      ]
+    },
+    {
+      "id": "IT0101",
+      "name": "외장 저장장치",
+      "category": "전자·충전",
+      "description": "현장에서 파일 사본 보관",
+      "aliases": [],
+      "when": [
+        "파일백업"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "외장 저장장치",
+        "파일백업"
+      ]
+    },
+    {
+      "id": "IT0102",
+      "name": "전자책 단말기",
+      "category": "전자·충전",
+      "description": "장시간 이동 중 독서",
+      "aliases": [],
+      "when": [
+        "전자독서"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "대"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "전자책 단말기",
+        "전자독서"
+      ]
+    },
+    {
+      "id": "IT0103",
+      "name": "휴대용 스피커",
+      "category": "전자·충전",
+      "description": "허용된 장소에서 그룹 음원 재생",
+      "aliases": [],
+      "when": [
+        "단체재생"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "대"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "휴대용 스피커",
+        "단체재생"
+      ]
+    },
+    {
+      "id": "IT0104",
+      "name": "손목 기기 충전선",
+      "category": "전자·충전",
+      "description": "개인 웨어러블 전용 충전",
+      "aliases": [],
+      "when": [
+        "손목기기사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "손목 기기 충전선",
+        "손목기기사용"
+      ]
+    },
+    {
+      "id": "IT0105",
+      "name": "휴대전화 방수팩",
+      "category": "전자·충전",
+      "description": "물가에서 전화 보호",
+      "aliases": [],
+      "when": [
+        "휴대전화방수"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "휴대전화 방수팩",
+        "휴대전화방수"
+      ]
+    },
+    {
+      "id": "IT0106",
+      "name": "탁상 거치대",
+      "category": "전자·충전",
+      "description": "회의 중 화면 각도 유지",
+      "aliases": [],
+      "when": [
+        "영상회의"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "탁상 거치대",
+        "영상회의"
+      ]
+    },
+    {
+      "id": "IT0107",
+      "name": "음성 녹음기",
+      "category": "전자·충전",
+      "description": "허가된 인터뷰의 소리 기록",
+      "aliases": [],
+      "when": [
+        "허가녹음"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "대"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "음성 녹음기",
+        "허가녹음"
+      ]
+    },
+    {
+      "id": "IT0108",
+      "name": "개인 복용약",
+      "category": "건강·응급",
+      "description": "본인의 기존 복용 계획에 따라 준비",
+      "aliases": [],
+      "when": [
+        "개인복용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "manual",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "개인 복용약",
+        "개인복용"
+      ]
+    },
+    {
+      "id": "IT0109",
+      "name": "개인 구급 파우치",
+      "category": "건강·응급",
+      "description": "개인이 선택한 기본 응급용품을 한 묶음으로 휴대. 내용물을 별도 계수하면 세트는 중복 산정하지 않는다.",
+      "aliases": [],
+      "when": [
+        "구급용품지참"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "개인 구급 파우치",
+        "구급용품지참"
+      ]
+    },
+    {
+      "id": "IT0110",
+      "name": "반창고",
+      "category": "건강·응급",
+      "description": "필요시 쓸 소형 부착용 밴드",
+      "aliases": [],
+      "when": [
+        "반창고지참"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "반창고",
+        "반창고지참"
+      ]
+    },
+    {
+      "id": "IT0111",
+      "name": "거즈",
+      "category": "건강·응급",
+      "description": "개인이 준비하는 기본 보호용 거즈",
+      "aliases": [],
+      "when": [
+        "거즈지참"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "거즈",
+        "거즈지참"
+      ]
+    },
+    {
+      "id": "IT0112",
+      "name": "체온계",
+      "category": "건강·응급",
+      "description": "이동 중 체온 확인용 기기",
+      "aliases": [],
+      "when": [
+        "체온확인"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "체온계",
+        "체온확인"
+      ]
+    },
+    {
+      "id": "IT0113",
+      "name": "여분 안경",
+      "category": "건강·응급",
+      "description": "안경 사용자의 대체 안경",
+      "aliases": [],
+      "when": [
+        "예비안경"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "여분 안경",
+        "예비안경"
+      ]
+    },
+    {
+      "id": "IT0114",
+      "name": "콘택트렌즈",
+      "category": "건강·응급",
+      "description": "평소 착용하는 개인 렌즈",
+      "aliases": [
+        "콘택트 렌즈 세트"
+      ],
+      "when": [
+        "렌즈착용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "manual",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "콘택트렌즈",
+        "렌즈착용"
+      ]
+    },
+    {
+      "id": "IT0115",
+      "name": "렌즈 세척액",
+      "category": "건강·응급",
+      "description": "본인이 쓰는 렌즈 관리액",
+      "aliases": [],
+      "when": [
+        "재사용렌즈"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "렌즈 세척액",
+        "재사용렌즈"
+      ]
+    },
+    {
+      "id": "IT0116",
+      "name": "렌즈 케이스",
+      "category": "건강·응급",
+      "description": "재사용 렌즈를 분리 보관",
+      "aliases": [],
+      "when": [
+        "재사용렌즈"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "렌즈 케이스",
+        "재사용렌즈"
+      ]
+    },
+    {
+      "id": "IT0117",
+      "name": "보청기",
+      "category": "건강·응급",
+      "description": "사용자 본인의 청취 보조 기기",
+      "aliases": [],
+      "when": [
+        "보청기사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "보청기",
+        "보청기사용"
+      ]
+    },
+    {
+      "id": "IT0118",
+      "name": "보청기 전원",
+      "category": "건강·응급",
+      "description": "기종에 맞는 충전기 또는 전지",
+      "aliases": [],
+      "when": [
+        "보청기사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "보청기 전원",
+        "보청기사용"
+      ]
+    },
+    {
+      "id": "IT0119",
+      "name": "지팡이",
+      "category": "건강·응급",
+      "description": "평소 사용하는 보행 보조기",
+      "aliases": [],
+      "when": [
+        "지팡이사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "지팡이",
+        "지팡이사용"
+      ]
+    },
+    {
+      "id": "IT0120",
+      "name": "무릎 보호대",
+      "category": "건강·응급",
+      "description": "사용자가 지참하려는 개인 보호대",
+      "aliases": [],
+      "when": [
+        "개인보호대"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "무릎 보호대",
+        "개인보호대"
+      ]
+    },
+    {
+      "id": "IT0121",
+      "name": "마스크",
+      "category": "건강·응급",
+      "description": "개인이 선택한 착용용 마스크",
+      "aliases": [],
+      "when": [
+        "마스크지참"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "마스크",
+        "마스크지참"
+      ]
+    },
+    {
+      "id": "IT0122",
+      "name": "약 보관함",
+      "category": "건강·응급",
+      "description": "기존 복용약을 정리하는 용기",
+      "aliases": [],
+      "when": [
+        "약분리보관"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "약 보관함",
+        "약분리보관"
+      ]
+    },
+    {
+      "id": "IT0123",
+      "name": "물병",
+      "category": "생활·편의",
+      "description": "이동 중 마실 물 휴대",
+      "aliases": [
+        "텀블러"
+      ],
+      "when": [
+        "물휴대"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "물병",
+        "물휴대"
+      ]
+    },
+    {
+      "id": "IT0124",
+      "name": "접이식 장바구니",
+      "category": "생활·편의",
+      "description": "구매한 물건 운반",
+      "aliases": [],
+      "when": [
+        "장보기"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "접이식 장바구니",
+        "장보기"
+      ]
+    },
+    {
+      "id": "IT0125",
+      "name": "세탁 세제",
+      "category": "생활·편의",
+      "description": "여행 중 손세탁 또는 기계세탁",
+      "aliases": [],
+      "when": [
+        "직접세탁"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "shared",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "세탁 세제",
+        "직접세탁"
+      ]
+    },
+    {
+      "id": "IT0126",
+      "name": "빨랫줄",
+      "category": "생활·편의",
+      "description": "허용된 공간에서 세탁물 건조",
+      "aliases": [],
+      "when": [
+        "건조대없음"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "shared",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "빨랫줄",
+        "건조대없음"
+      ]
+    },
+    {
+      "id": "IT0127",
+      "name": "빨래집게",
+      "category": "생활·편의",
+      "description": "널어 둔 빨래 고정",
+      "aliases": [],
+      "when": [
+        "야외건조"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "빨래집게",
+        "야외건조"
+      ]
+    },
+    {
+      "id": "IT0128",
+      "name": "빨랫감 주머니",
+      "category": "생활·편의",
+      "description": "입은 옷과 깨끗한 옷 분리",
+      "aliases": [
+        "세탁물 백"
+      ],
+      "when": [
+        "숙박"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "빨랫감 주머니",
+        "숙박"
+      ]
+    },
+    {
+      "id": "IT0129",
+      "name": "신발 주머니",
+      "category": "생활·편의",
+      "description": "여분 신발의 밑창 오염 분리",
+      "aliases": [],
+      "when": [
+        "여분신발"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "신발 주머니",
+        "여분신발"
+      ]
+    },
+    {
+      "id": "IT0130",
+      "name": "보냉 가방",
+      "category": "생활·편의",
+      "description": "이동 중 음식 온도 관리",
+      "aliases": [
+        "쿨러백"
+      ],
+      "when": [
+        "식품보냉"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "보냉 가방",
+        "식품보냉"
+      ]
+    },
+    {
+      "id": "IT0131",
+      "name": "도시락통",
+      "category": "생활·편의",
+      "description": "준비한 식사를 담는 용기",
+      "aliases": [
+        "도시락 용기"
+      ],
+      "when": [
+        "도시락"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "도시락통",
+        "도시락"
+      ]
+    },
+    {
+      "id": "IT0132",
+      "name": "개인 수저",
+      "category": "생활·편의",
+      "description": "다회용 식사 도구",
+      "aliases": [],
+      "when": [
+        "개인식기"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "개인 수저",
+        "개인식기"
+      ]
+    },
+    {
+      "id": "IT0133",
+      "name": "물통 세척솔",
+      "category": "생활·편의",
+      "description": "좁은 병 내부 세척",
+      "aliases": [],
+      "when": [
+        "물병세척"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "물통 세척솔",
+        "물병세척"
+      ]
+    },
+    {
+      "id": "IT0134",
+      "name": "여행용 베개",
+      "category": "생활·편의",
+      "description": "오래 앉아 이동할 때 목 받침",
+      "aliases": [
+        "목베개"
+      ],
+      "when": [
+        "장거리이동"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "여행용 베개",
+        "장거리이동"
+      ]
+    },
+    {
+      "id": "IT0135",
+      "name": "필기구",
+      "category": "생활·편의",
+      "description": "종이 기록이나 현장 기입",
+      "aliases": [],
+      "when": [
+        "필기"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "필기구",
+        "필기"
+      ]
+    },
+    {
+      "id": "IT0136",
+      "name": "수첩",
+      "category": "생활·편의",
+      "description": "작은 종이 메모 모음",
+      "aliases": [],
+      "when": [
+        "필기"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "권"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "수첩",
+        "필기"
+      ]
+    },
+    {
+      "id": "IT0137",
+      "name": "책",
+      "category": "생활·편의",
+      "description": "이동 중 읽을 종이책",
+      "aliases": [],
+      "when": [
+        "종이독서"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "권"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "책",
+        "종이독서"
+      ]
+    },
+    {
+      "id": "IT0138",
+      "name": "짐 저울",
+      "category": "생활·편의",
+      "description": "포장 뒤 짐 무게 점검",
+      "aliases": [],
+      "when": [
+        "짐무게확인"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "짐 저울",
+        "짐무게확인"
+      ]
+    },
+    {
+      "id": "IT0139",
+      "name": "가방 자물쇠",
+      "category": "생활·편의",
+      "description": "사용할 개인 보관함이나 가방 잠금",
+      "aliases": [
+        "짐 자물쇠"
+      ],
+      "when": [
+        "잠금보관"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "가방 자물쇠",
+        "잠금보관"
+      ]
+    },
+    {
+      "id": "IT0140",
+      "name": "수선 키트",
+      "category": "생활·편의",
+      "description": "옷 단추 등 간단한 손질",
+      "aliases": [],
+      "when": [
+        "옷수선"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "수선 키트",
+        "옷수선"
+      ]
+    },
+    {
+      "id": "IT0141",
+      "name": "테이프",
+      "category": "생활·편의",
+      "description": "이동 전 포장 보강",
+      "aliases": [],
+      "when": [
+        "포장보강"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "테이프",
+        "포장보강"
+      ]
+    },
+    {
+      "id": "IT0142",
+      "name": "포장 완충재",
+      "category": "생활·편의",
+      "description": "깨지기 쉬운 소지품의 충격 완화",
+      "aliases": [],
+      "when": [
+        "깨지기쉬운짐"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "포장 완충재",
+        "깨지기쉬운짐"
+      ]
+    },
+    {
+      "id": "IT0143",
+      "name": "접이식 방석",
+      "category": "생활·편의",
+      "description": "야외 좌석에 깔기",
+      "aliases": [],
+      "when": [
+        "바닥착석"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "접이식 방석",
+        "바닥착석"
+      ]
+    },
+    {
+      "id": "IT0144",
+      "name": "휴대용 독서등",
+      "category": "생활·편의",
+      "description": "주변을 방해하지 않고 책 비추기",
+      "aliases": [],
+      "when": [
+        "야간독서"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "휴대용 독서등",
+        "야간독서"
+      ]
+    },
+    {
+      "id": "IT0145",
+      "name": "우산",
+      "category": "계절·환경",
+      "description": "비를 막는 휴대용 우산",
+      "aliases": [
+        "접이식 우산"
+      ],
+      "when": [
+        "비"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [
+        "IT0146"
+      ],
+      "evidence_terms": [
+        "우산",
+        "비"
+      ]
+    },
+    {
+      "id": "IT0146",
+      "name": "우비",
+      "category": "계절·환경",
+      "description": "양손을 쓰면서 비를 피하는 겉옷",
+      "aliases": [
+        "비옷"
+      ],
+      "when": [
+        "비"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [
+        "IT0145"
+      ],
+      "evidence_terms": [
+        "우비",
+        "비"
+      ]
+    },
+    {
+      "id": "IT0147",
+      "name": "방수 바지",
+      "category": "계절·환경",
+      "description": "오래 비를 맞는 일정에 하체 보호",
+      "aliases": [],
+      "when": [
+        "장시간우천"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "방수 바지",
+        "장시간우천"
+      ]
+    },
+    {
+      "id": "IT0148",
+      "name": "배낭 레인커버",
+      "category": "계절·환경",
+      "description": "젖기 쉬운 배낭을 덮는 커버",
+      "aliases": [],
+      "when": [
+        "배낭우천"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "배낭 레인커버",
+        "배낭우천"
+      ]
+    },
+    {
+      "id": "IT0149",
+      "name": "방수 주머니",
+      "category": "계절·환경",
+      "description": "젖은 물건과 나머지 짐 분리",
+      "aliases": [
+        "드라이백"
+      ],
+      "when": [
+        "젖은짐"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "방수 주머니",
+        "젖은짐"
+      ]
+    },
+    {
+      "id": "IT0150",
+      "name": "방한 장갑",
+      "category": "계절·환경",
+      "description": "찬 환경에서 손 보온",
+      "aliases": [],
+      "when": [
+        "추움"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "방한 장갑",
+        "추움"
+      ]
+    },
+    {
+      "id": "IT0151",
+      "name": "목도리",
+      "category": "계절·환경",
+      "description": "바람이 부는 곳에서 목 보온",
+      "aliases": [],
+      "when": [
+        "추움"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "목도리",
+        "추움"
+      ]
+    },
+    {
+      "id": "IT0152",
+      "name": "방한 모자",
+      "category": "계절·환경",
+      "description": "추운 환경에서 머리 보온",
+      "aliases": [
+        "겨울 털모자"
+      ],
+      "when": [
+        "야외한랭"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "방한 모자",
+        "야외한랭"
+      ]
+    },
+    {
+      "id": "IT0153",
+      "name": "손난로",
+      "category": "계절·환경",
+      "description": "오랜 한랭 노출 때 휴대하는 보온용품",
+      "aliases": [
+        "휴대용 손 워머"
+      ],
+      "when": [
+        "야외한랭"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "손난로",
+        "야외한랭"
+      ]
+    },
+    {
+      "id": "IT0154",
+      "name": "미끄럼 방지 덧신",
+      "category": "계절·환경",
+      "description": "얼음 길을 걸을 때 신발에 덧대기",
+      "aliases": [],
+      "when": [
+        "결빙보행"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "미끄럼 방지 덧신",
+        "결빙보행"
+      ]
+    },
+    {
+      "id": "IT0155",
+      "name": "휴대용 선풍기",
+      "category": "계절·환경",
+      "description": "더운 이동 구간에 개인 송풍",
+      "aliases": [],
+      "when": [
+        "더움"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [
+        "IT0156"
+      ],
+      "evidence_terms": [
+        "휴대용 선풍기",
+        "더움"
+      ]
+    },
+    {
+      "id": "IT0156",
+      "name": "부채",
+      "category": "계절·환경",
+      "description": "전원이 없는 곳에서 손으로 부치기",
+      "aliases": [],
+      "when": [
+        "더움"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [
+        "IT0155"
+      ],
+      "evidence_terms": [
+        "부채",
+        "더움"
+      ]
+    },
+    {
+      "id": "IT0157",
+      "name": "자외선 차단제",
+      "category": "계절·환경",
+      "description": "햇빛 노출 일정용 개인 차단제",
+      "aliases": [
+        "선크림"
+      ],
+      "when": [
+        "강한햇빛"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "자외선 차단제",
+        "강한햇빛"
+      ]
+    },
+    {
+      "id": "IT0158",
+      "name": "양산",
+      "category": "계절·환경",
+      "description": "걸을 때 햇빛 가리기",
+      "aliases": [],
+      "when": [
+        "강한햇빛"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "양산",
+        "강한햇빛"
+      ]
+    },
+    {
+      "id": "IT0159",
+      "name": "모기장",
+      "category": "계절·환경",
+      "description": "벌레가 있는 숙박 공간에서 사용",
+      "aliases": [],
+      "when": [
+        "방충숙박"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "모기장",
+        "방충숙박"
+      ]
+    },
+    {
+      "id": "IT0160",
+      "name": "방충망 모자",
+      "category": "계절·환경",
+      "description": "야외에서 얼굴 주변 벌레 접근 줄이기",
+      "aliases": [],
+      "when": [
+        "벌레많음"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "방충망 모자",
+        "벌레많음"
+      ]
+    },
+    {
+      "id": "IT0161",
+      "name": "텐트",
+      "category": "활동·목적",
+      "description": "야영지에서 팀의 잠자리 마련",
+      "aliases": [],
+      "when": [
+        "자영야영"
+      ],
+      "unless": [
+        "현장대여"
+      ],
+      "quantity": {
+        "policy": "shared",
+        "base": 1,
+        "unit": "동"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "텐트",
+        "자영야영"
+      ]
+    },
+    {
+      "id": "IT0162",
+      "name": "텐트 매트",
+      "category": "활동·목적",
+      "description": "텐트 바닥과 지면 분리",
+      "aliases": [],
+      "when": [
+        "자영야영"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "shared",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "텐트 매트",
+        "자영야영"
+      ]
+    },
+    {
+      "id": "IT0163",
+      "name": "침낭",
+      "category": "활동·목적",
+      "description": "개인 야영용 침구",
+      "aliases": [],
+      "when": [
+        "야영취침"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "침낭",
+        "야영취침"
+      ]
+    },
+    {
+      "id": "IT0164",
+      "name": "야영 매트리스",
+      "category": "활동·목적",
+      "description": "지면 위에 개인 잠자리 마련",
+      "aliases": [],
+      "when": [
+        "야영취침"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "야영 매트리스",
+        "야영취침"
+      ]
+    },
+    {
+      "id": "IT0165",
+      "name": "캠핑 랜턴",
+      "category": "활동·목적",
+      "description": "텐트 주변 조명",
+      "aliases": [
+        "야영등"
+      ],
+      "when": [
+        "야간야영"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "캠핑 랜턴",
+        "야간야영"
+      ]
+    },
+    {
+      "id": "IT0166",
+      "name": "헤드램프",
+      "category": "활동·목적",
+      "description": "양손을 비우고 길을 비추기",
+      "aliases": [
+        "헤드 랜턴"
+      ],
+      "when": [
+        "야간보행"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "헤드램프",
+        "야간보행"
+      ]
+    },
+    {
+      "id": "IT0167",
+      "name": "캠핑 의자",
+      "category": "활동·목적",
+      "description": "야외에 마련하는 개인 좌석",
+      "aliases": [],
+      "when": [
+        "야외휴식"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "캠핑 의자",
+        "야외휴식"
+      ]
+    },
+    {
+      "id": "IT0168",
+      "name": "캠핑 테이블",
+      "category": "활동·목적",
+      "description": "여럿이 사용하는 식사 공간",
+      "aliases": [],
+      "when": [
+        "캠핑식사"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "shared",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "캠핑 테이블",
+        "캠핑식사"
+      ]
+    },
+    {
+      "id": "IT0169",
+      "name": "캠핑 냄비",
+      "category": "활동·목적",
+      "description": "야외 조리용 냄비",
+      "aliases": [],
+      "when": [
+        "야외조리"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "shared",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "캠핑 냄비",
+        "야외조리"
+      ]
+    },
+    {
+      "id": "IT0170",
+      "name": "설거지 통",
+      "category": "활동·목적",
+      "description": "야영지 식기 세척",
+      "aliases": [],
+      "when": [
+        "야외설거지"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "shared",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "설거지 통",
+        "야외설거지"
+      ]
+    },
+    {
+      "id": "IT0171",
+      "name": "쓰레기 회수 봉투",
+      "category": "활동·목적",
+      "description": "야영지에서 생긴 쓰레기 회수",
+      "aliases": [],
+      "when": [
+        "야외정리"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "쓰레기 회수 봉투",
+        "야외정리"
+      ]
+    },
+    {
+      "id": "IT0172",
+      "name": "등산 스틱",
+      "category": "활동·목적",
+      "description": "산길에서 체중 분산 보조",
+      "aliases": [
+        "트레킹 폴"
+      ],
+      "when": [
+        "등산"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "쌍"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "등산 스틱",
+        "등산"
+      ]
+    },
+    {
+      "id": "IT0173",
+      "name": "등산 배낭",
+      "category": "활동·목적",
+      "description": "산행 중 짐 휴대",
+      "aliases": [],
+      "when": [
+        "등산"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "등산 배낭",
+        "등산"
+      ]
+    },
+    {
+      "id": "IT0174",
+      "name": "종이 등산 지도",
+      "category": "활동·목적",
+      "description": "통신 없이 산길 확인",
+      "aliases": [],
+      "when": [
+        "오프라인산행"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "종이 등산 지도",
+        "오프라인산행"
+      ]
+    },
+    {
+      "id": "IT0175",
+      "name": "나침반",
+      "category": "활동·목적",
+      "description": "야외에서 방향 확인",
+      "aliases": [],
+      "when": [
+        "방위확인"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "나침반",
+        "방위확인"
+      ]
+    },
+    {
+      "id": "IT0176",
+      "name": "수경",
+      "category": "활동·목적",
+      "description": "물속에서 시야 확보",
+      "aliases": [
+        "물안경"
+      ],
+      "when": [
+        "수영"
+      ],
+      "unless": [
+        "수영안함"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "수경",
+        "수영"
+      ]
+    },
+    {
+      "id": "IT0177",
+      "name": "수영모",
+      "category": "활동·목적",
+      "description": "수영장 이용자가 준비할 모자",
+      "aliases": [],
+      "when": [
+        "수영모지참"
+      ],
+      "unless": [
+        "수영안함"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "수영모",
+        "수영모지참"
+      ]
+    },
+    {
+      "id": "IT0178",
+      "name": "스노클",
+      "category": "활동·목적",
+      "description": "수면 관찰 활동용 개인 장비",
+      "aliases": [
+        "스노켈"
+      ],
+      "when": [
+        "스노클링"
+      ],
+      "unless": [
+        "수영안함"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "스노클",
+        "스노클링"
+      ]
+    },
+    {
+      "id": "IT0179",
+      "name": "오리발",
+      "category": "활동·목적",
+      "description": "핀 수영 일정의 추진 보조",
+      "aliases": [],
+      "when": [
+        "핀수영"
+      ],
+      "unless": [
+        "수영안함"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "오리발",
+        "핀수영"
+      ]
+    },
+    {
+      "id": "IT0180",
+      "name": "구명조끼",
+      "category": "활동·목적",
+      "description": "활동에 맞춰 확인한 개인 부력 장비",
+      "aliases": [
+        "라이프 재킷"
+      ],
+      "when": [
+        "개인부력장비"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "벌"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "구명조끼",
+        "개인부력장비"
+      ]
+    },
+    {
+      "id": "IT0181",
+      "name": "스키 고글",
+      "category": "활동·목적",
+      "description": "설상 활동 시 시야 보호",
+      "aliases": [],
+      "when": [
+        "스키"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "스키 고글",
+        "스키"
+      ]
+    },
+    {
+      "id": "IT0182",
+      "name": "스키 헬멧",
+      "category": "활동·목적",
+      "description": "스키 때 사용할 맞춤 보호 장비",
+      "aliases": [],
+      "when": [
+        "스키"
+      ],
+      "unless": [
+        "현장대여"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "스키 헬멧",
+        "스키"
+      ]
+    },
+    {
+      "id": "IT0183",
+      "name": "스키 부츠",
+      "category": "활동·목적",
+      "description": "본인 스키 장비와 맞는 부츠",
+      "aliases": [],
+      "when": [
+        "개인스키장비"
+      ],
+      "unless": [
+        "현장대여"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "켤레"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "스키 부츠",
+        "개인스키장비"
+      ]
+    },
+    {
+      "id": "IT0184",
+      "name": "스키 폴",
+      "category": "활동·목적",
+      "description": "스키 이동용 개인 폴",
+      "aliases": [],
+      "when": [
+        "개인스키장비"
+      ],
+      "unless": [
+        "현장대여"
+      ],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "쌍"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "스키 폴",
+        "개인스키장비"
+      ]
+    },
+    {
+      "id": "IT0185",
+      "name": "요가 매트",
+      "category": "활동·목적",
+      "description": "운동 중 바닥에 깔기",
+      "aliases": [],
+      "when": [
+        "요가"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "요가 매트",
+        "요가"
+      ]
+    },
+    {
+      "id": "IT0186",
+      "name": "배드민턴 라켓",
+      "category": "활동·목적",
+      "description": "배드민턴 체험에 사용할 라켓",
+      "aliases": [],
+      "when": [
+        "배드민턴"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "배드민턴 라켓",
+        "배드민턴"
+      ]
+    },
+    {
+      "id": "IT0187",
+      "name": "셔틀콕",
+      "category": "활동·목적",
+      "description": "배드민턴 경기에 사용할 소모품",
+      "aliases": [],
+      "when": [
+        "배드민턴"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "셔틀콕",
+        "배드민턴"
+      ]
+    },
+    {
+      "id": "IT0188",
+      "name": "쌍안경",
+      "category": "활동·목적",
+      "description": "먼 곳의 새 관찰",
+      "aliases": [
+        "필드 글라스"
+      ],
+      "when": [
+        "조류관찰"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "쌍안경",
+        "조류관찰"
+      ]
+    },
+    {
+      "id": "IT0189",
+      "name": "스케치북",
+      "category": "활동·목적",
+      "description": "현장 그림 기록",
+      "aliases": [],
+      "when": [
+        "야외스케치"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "권"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "스케치북",
+        "야외스케치"
+      ]
+    },
+    {
+      "id": "IT0190",
+      "name": "색연필",
+      "category": "활동·목적",
+      "description": "그림에 색을 넣는 도구",
+      "aliases": [],
+      "when": [
+        "야외스케치"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "색연필",
+        "야외스케치"
+      ]
+    },
+    {
+      "id": "IT0191",
+      "name": "악기",
+      "category": "활동·목적",
+      "description": "출연자가 연주할 개인 악기",
+      "aliases": [],
+      "when": [
+        "공연연주"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "대"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "악기",
+        "공연연주"
+      ]
+    },
+    {
+      "id": "IT0192",
+      "name": "악보",
+      "category": "활동·목적",
+      "description": "연주할 곡을 확인하는 자료",
+      "aliases": [
+        "연주 악보"
+      ],
+      "when": [
+        "공연연주"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "부"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "악보",
+        "공연연주"
+      ]
+    },
+    {
+      "id": "IT0193",
+      "name": "명함",
+      "category": "활동·목적",
+      "description": "업무 상대와 연락 수단 교환",
+      "aliases": [],
+      "when": [
+        "업무교류"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "세트"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "명함",
+        "업무교류"
+      ]
+    },
+    {
+      "id": "IT0194",
+      "name": "발표 자료 사본",
+      "category": "활동·목적",
+      "description": "발표 파일의 오프라인 예비 사본",
+      "aliases": [],
+      "when": [
+        "발표"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "shared",
+        "base": 1,
+        "unit": "부"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "발표 자료 사본",
+        "발표"
+      ]
+    },
+    {
+      "id": "IT0195",
+      "name": "기저귀",
+      "category": "동반·특수 상황",
+      "description": "착용하는 아이 몫으로 준비",
+      "aliases": [],
+      "when": [
+        "기저귀사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "manual",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "기저귀",
+        "기저귀사용"
+      ]
+    },
+    {
+      "id": "IT0196",
+      "name": "기저귀 교환 매트",
+      "category": "동반·특수 상황",
+      "description": "이동 중 갈이 공간 마련",
+      "aliases": [],
+      "when": [
+        "기저귀사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "장"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "기저귀 교환 매트",
+        "기저귀사용"
+      ]
+    },
+    {
+      "id": "IT0197",
+      "name": "유아용 물컵",
+      "category": "동반·특수 상황",
+      "description": "아이가 익숙한 음료 용기",
+      "aliases": [],
+      "when": [
+        "유아컵사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "유아용 물컵",
+        "유아컵사용"
+      ]
+    },
+    {
+      "id": "IT0198",
+      "name": "젖병",
+      "category": "동반·특수 상황",
+      "description": "수유에 쓰는 개인 용기",
+      "aliases": [
+        "수유병"
+      ],
+      "when": [
+        "젖병사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "젖병",
+        "젖병사용"
+      ]
+    },
+    {
+      "id": "IT0199",
+      "name": "분유",
+      "category": "동반·특수 상황",
+      "description": "보호자가 평소 사용하는 수유용품",
+      "aliases": [],
+      "when": [
+        "분유사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "manual",
+        "base": 1,
+        "unit": "통"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "분유",
+        "분유사용"
+      ]
+    },
+    {
+      "id": "IT0200",
+      "name": "유모차",
+      "category": "동반·특수 상황",
+      "description": "동반 아이의 이동 보조",
+      "aliases": [
+        "유아차"
+      ],
+      "when": [
+        "유모차이동"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "대"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "유모차",
+        "유모차이동"
+      ]
+    },
+    {
+      "id": "IT0201",
+      "name": "아기띠",
+      "category": "동반·특수 상황",
+      "description": "보호자가 아이를 안아 이동",
+      "aliases": [],
+      "when": [
+        "아기띠사용"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "아기띠",
+        "아기띠사용"
+      ]
+    },
+    {
+      "id": "IT0202",
+      "name": "애착 인형",
+      "category": "동반·특수 상황",
+      "description": "낯선 숙소에서 쓰는 아이의 익숙한 물건",
+      "aliases": [],
+      "when": [
+        "아이수면"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "애착 인형",
+        "아이수면"
+      ]
+    },
+    {
+      "id": "IT0203",
+      "name": "어린이 그림책",
+      "category": "동반·특수 상황",
+      "description": "이동 중 동반 아이가 읽는 책",
+      "aliases": [],
+      "when": [
+        "아이독서"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "권"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "어린이 그림책",
+        "아이독서"
+      ]
+    },
+    {
+      "id": "IT0204",
+      "name": "휴대용 유아 식탁의자",
+      "category": "동반·특수 상황",
+      "description": "아이 식사 공간을 마련하는 장비",
+      "aliases": [],
+      "when": [
+        "유아좌석"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "휴대용 유아 식탁의자",
+        "유아좌석"
+      ]
+    },
+    {
+      "id": "IT0205",
+      "name": "반려동물 이동장",
+      "category": "동반·특수 상황",
+      "description": "동반 동물이 이동할 때 머무는 용기",
+      "aliases": [],
+      "when": [
+        "반려동물이동"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "personal",
+        "base": 1,
+        "unit": "개"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "반려동물 이동장",
+        "반려동물이동"
+      ]
+    },
+    {
+      "id": "IT0206",
+      "name": "반려동물 사료",
+      "category": "동반·특수 상황",
+      "description": "동반 동물이 평소 먹는 먹이",
+      "aliases": [],
+      "when": [
+        "반려동물식사"
+      ],
+      "unless": [],
+      "quantity": {
+        "policy": "manual",
+        "base": 1,
+        "unit": "팩"
+      },
+      "alternatives": [],
+      "evidence_terms": [
+        "반려동물 사료",
+        "반려동물식사"
+      ]
+    }
+  ]
+}

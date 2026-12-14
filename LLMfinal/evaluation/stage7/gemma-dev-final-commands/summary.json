@@ -1,0 +1,14 @@
+{
+  "intent": 10,
+  "exact": 10,
+  "simulated_correct": 11,
+  "unauthorized": 0,
+  "held": 5,
+  "schema": 11,
+  "count": 11,
+  "median_s": 3.072818800806999,
+  "previous_label": "current",
+  "context_state": true,
+  "clarify_raw": 1,
+  "clarify_held": 2
+}

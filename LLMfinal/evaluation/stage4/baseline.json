@@ -1,0 +1,43 @@
+{
+  "score": {
+    "count": 10,
+    "returned": 10,
+    "json": 10,
+    "schema": 10,
+    "truncated": 0,
+    "id_rows": 17,
+    "valid_id_rows": 17,
+    "rules_f1": 0.6972494172494172,
+    "llm_raw_f1": 0.8958333333333334,
+    "llm_validated_f1": 0.8809523809523809,
+    "precision": 0.7867460317460317,
+    "recall": 0.9357142857142857,
+    "combined": 0.8343650793650793,
+    "fixed_f1": 0.8343650793650793,
+    "provisional": 0.8676984126984126,
+    "registered_extra": 15,
+    "pending_new": 1,
+    "missing_required": 0,
+    "unnecessary_unlisted": 17,
+    "raw_duplicates": 2,
+    "median_s": 10.828294800128788,
+    "p95_s": 14.09575697989203,
+    "combined_n": 10,
+    "llm_raw_f1_n": 8,
+    "llm_validated_f1_n": 7
+  },
+  "protected": {
+    "app/llm/recommendation_contract.py": "7c0ac172b62924fb94a78b7a59abec1ed86dc59bdd41fd3181c60b868f76e45e",
+    "evaluation/pilot/gemma_contract_benchmark.py": "067c134c6dde7675a89dbd87f5a5c76f2c0f4a40592664d6e226fae3524c656b",
+    "evaluation/pilot/colab/packing-pilot-role-split.ipynb": "5bc9b9d60d680e21a133b0611d3d81c294d3ef8ddce89b5152f0d21a75fe6360",
+    "data/catalog.json": "5faac115219009b5d2e8c9cdec4182b665451a784a3091411d0987c37e5fd7d1",
+    "config/rules.json": "15f9cddc0753efba3395e00b45b004fb01c4ab6c52c16afd600ba6e309ba99d6",
+    "config/contracts.schema.json": "e97e971211bba1184f6dc7e665d273a8ad9eb237b23c8c048f55c2e10b741d2b",
+    "evaluation/dev/scenarios.json": "16108f057c0f79b4712fe270296877a6c58b3102dc8649885d8041a52b157a6d",
+    "evaluation/dev/gold.draft.json": "e9d6cb625ca8726f75e2d92e8d4e9eaacf135ac2494cb0597036364d22386584",
+    ".local/gemma-contract-20261127-v3-verified/scores.json": "5b6c6dfce0cbce9a3ff4415cbfdd51a68ed834860e46b806772d47cbd9bd1fe9",
+    ".local/gemma-contract-20261127-v3-verified/decision-evidence.json": "4a3860477b9598dc4dee013b00e783b868463f8c5e4f96f202c93c3d3fa44557",
+    ".local/gemma-contract-20261127-v3-verified/full-requests.jsonl": "b8ae05b2dc1d2a27253e48befad4a6759b44529c89c620c6809f9aecbc4b212c",
+    ".local/gemma-contract-20261127-v3-verified/pilot-requests.jsonl": "80d2c49fdb99fd49753da5e4047cb349684848abcb7f77e278107a9b8b0e04a6"
+  }
+}
