@@ -4,7 +4,7 @@
 
 ## 1. 프로젝트 받기
 
-1. [저장소 첫 화면](https://github.com/sj030206sa/LLMfinal)에서 초록색 **Code → Download ZIP**을 누릅니다.
+1. 화면 위쪽 경로에 보이는 두 `LLMfinal` 중 **맨 왼쪽 파란색 [LLMfinal](https://github.com/sj030206sa/LLMfinal)**을 눌러 저장소 첫 화면으로 이동합니다. 초록색 **Code**를 누르고 **Download ZIP**을 선택합니다.
 2. 받은 ZIP을 마우스 오른쪽 버튼으로 클릭하고 **모두 압축 풀기**를 선택합니다.
 3. 압축을 푼 `LLMfinal-main` 안의 `LLMfinal` 폴더를 엽니다. `README.md`와 `setup_jimpick.bat`가 함께 보이면 맞는 폴더입니다.
 
